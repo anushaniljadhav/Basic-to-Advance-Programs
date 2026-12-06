@@ -11,9 +11,7 @@ import java.util.Scanner;
 public class SwitchCRUDOperationsMethods {
 
 	public static Statement getDBConnectionCRUD() throws SQLException{
-		String url = "jdbc:mysql://localhost:3306/demo";
-		String un = "root";
-		String pass = "Admin@123";
+		
 		Connection conn = DriverManager.getConnection(url, un, pass);
 		Statement st = conn.createStatement();//
 		return st;
