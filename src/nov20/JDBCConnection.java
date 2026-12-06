@@ -11,7 +11,7 @@ public class JDBCConnection {
 		
 		String url = "jdbc:mysql://localhost:3306/demo";//DB name demo
 		String un  ="root";
-		String pass ="Admin@123";
+		String pass ="#123";
 		//Connection con = DriverManager.getConnection(url, un, pass);
 		Connection conn = DriverManager.getConnection(url, un, pass);
 		System.out.println("connection establish successfully");

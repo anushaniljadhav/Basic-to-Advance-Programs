@@ -9,7 +9,7 @@ public class SQLConnectivity {
 	public static void main(String[] args) throws Exception {
 	//Class.forName("com.mysql.cj.jdbc.Driver");
 		
-	Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/Demo","root","Admin@123");
+	Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/Demo","root","#123");
 	Statement st =con.createStatement();
 	String query = "INSERT INTO `demo1`VALUES ('35', 'Raj', 'Indore');";
 	int row = st.executeUpdate(query);	

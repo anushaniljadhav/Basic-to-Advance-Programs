@@ -12,7 +12,7 @@ public class JDBCConnection {
 		Class.forName("com.mysql.cj.jdbc.Driver");
 		String url = "jdbc:mysql://localhost:3306/Book";
 		String usernm="root";	
-	    String Pass ="Admin@123";
+	    String Pass ="#123";
 		Connection con = DriverManager.getConnection(url,usernm,Pass);
 		Scanner sc = new Scanner(System.in);
 		System.out.println("enter id");

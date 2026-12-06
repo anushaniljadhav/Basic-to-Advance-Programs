@@ -11,7 +11,7 @@ public class SelectRevision {
 	public static void main(String[] args) throws SQLException {//select all
 		String url = "jdbc:mysql://localhost:3306/nirmaan";// DB name demo
 		String un = "root";
-		String pass = "Admin@123";
+		String pass = "#123";
 		Connection conn = DriverManager.getConnection(url, un, pass);
 		System.out.println("connection establish successfully");
 		Statement st = conn.createStatement();

@@ -11,7 +11,7 @@ public class RevisionCURDOperation {
 		
 		String url ="jdbc:mysql://localhost:3306/nirmaan";
 		String un = "root";
-		String pass="Admin@123";
+		String pass="#123";
 		Connection con = DriverManager.getConnection(url, un, pass);
         Statement st = con.createStatement();
         String query = "Insert into college(id ,name,city,capacity,university_name) values(90,'AniketClg','delhi',50000,'ISCE')";
