@@ -1,0 +1,9 @@
+write a java program for the student class:
+take 3 fields such as the student marks , Id , Name.
+use the getter setter  and use the proper validations.
+
+
+write a java program for the Employee class:
+take 6 fields such as the Employee Id , Name,
+salary, department , desc ,mobile no.
+use the getter setter  and use the proper validations.
